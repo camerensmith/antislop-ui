@@ -2,6 +2,12 @@
 
 `antislop-ui` is an agent skill for planning and auditing video game interfaces on console, PC, and mobile. Use it for HUDs, menus, settings, shops, inventories, tutorials, and feedback.
 
+## Install
+
+```sh
+npx skills add camerensmith/antislop-video-game-ui-skill --skill antislop-ui
+```
+
 ## Use the skill
 
 Point your agent to [SKILL.md](SKILL.md) in the repository, or copy it into an `antislop-ui` folder in your agent's skills directory. Start a new session if your agent discovers skills at startup.
