@@ -87,6 +87,7 @@ Main menu
 
 - Center the content of each standard button horizontally and vertically within its visible bounds. Center the label, icon, and input glyph as one group. For a button with only an icon, center the icon itself. Use a consistent intentional alignment for navigation and list rows.
 - Check every button in context across supported sizes, input methods, and states, including focus, press, disabled, and loading where applicable. Check the longest localized label and verify that icons, labels, and hit targets stay aligned as states change.
+- Apply the same centering and review to tabs, chips, pills, badges, and other enclosed UI elements. Center the label and icons as one group within the visible bounds, with balanced padding. Use deliberate alignment for containers with separate fields or controls.
 - Give the current task at most one primary action. Use secondary styling for an alternative in the same task. Use a quiet tertiary control for optional help or details. Keep Back and Cancel easy to find.
 - Keep related buttons in one group. Stack them when labels or touch targets need more room. Align edges, use consistent spacing, and keep the visual order and focus order in sync. Avoid nested stacks, competing filled buttons, and unrelated actions in the same group.
 - Keep button roles, order, and confirm/back bindings stable across equivalent screens. Update the primary action only when the task visibly changes. Update its label and input hint together, and keep status changes from moving the other buttons.
@@ -180,6 +181,7 @@ Make the hierarchy readable before adding decoration. Follow the game’s art di
 - Stacked blocks share column edges. A form above the table it adds to lines its fields up with the table's columns.
 - Size table columns to their content and give the leftover width to one column. Don't spread cells so far apart that a row's action sits far from the value it changes.
 - Never let a name, date, amount, or status wrap inside a table cell. Widen the column or truncate.
+- For player-facing table text, show the full value. Widen the column or reflow the row when space runs out.
 - Hide or style default OS scrollbars on inner lists and containers.
 - No layout shift: reserve space for loading, hover, and selected states, and never change font weight on selection.
 
@@ -221,6 +223,7 @@ Make the hierarchy readable before adding decoration. Follow the game’s art di
 
 ### Text
 
+- Keep all visible UI copy readable in full. Check buttons, tabs, chips, labels, headings, and body text for overflow, clipping, or truncation ellipses (`...` or `…`). Give text more room, reflow the layout, wrap where appropriate, or shorten the copy while keeping its meaning. Verify at the smallest supported size and with the longest localized copy.
 - Use plain bullets, such as `•`, for short lists and numbers for steps that must be followed in order. Avoid emoji bullets and decorative markers such as `✨`, `🚀`, `❌`, and `✅`. Where a symbol conveys an actual state or action, use the game's consistent icon and provide a label when needed.
 - Delete copy that adds no information needed to act. Put secondary explanations behind an accessible tooltip or help view. In ordinary forms, use one label and remove routine sublabels. Keep essential constraints and inline errors visible.
 - Keep placeholder copy out of finished screens. Cut hype such as "Supercharge" and "Seamless" and replace vague calls to action with the actual verb. Reserve words like "Unlock" for real game actions.
