@@ -274,6 +274,7 @@ Walk through the game in motion and check the common failure patterns before del
 
 ### Process
 
+- Run or build and launch the actual game. Check the HUD, menus, and overlays at every supported screen size, resolution, aspect ratio, and orientation that applies. Verify that UI elements do not overlap, controls and their hit targets remain fully visible and usable, and labels have clear padding from screen and container edges. Fix issues and recheck the affected sizes in the running game.
 - Critique your own screen, then delete more, before showing it.
 - Measure contrast in each shipped theme and over representative scenes. For web UI, use WCAG AA as a baseline: 4.5:1 for normal text and 3:1 for large text and essential control boundaries or icons.
 - Test motion with reduced-motion settings. Keep routine state transitions short, preserve feedback, and avoid scaling or lifting rows under the current input target.
