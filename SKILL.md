@@ -85,6 +85,8 @@ Main menu
 
 ### Button hierarchy and context switching
 
+- Center the content of each standard button horizontally and vertically within its visible bounds. Center the label, icon, and input glyph as one group. For a button with only an icon, center the icon itself. Use a consistent intentional alignment for navigation and list rows.
+- Check every button in context across supported sizes, input methods, and states, including focus, press, disabled, and loading where applicable. Check the longest localized label and verify that icons, labels, and hit targets stay aligned as states change.
 - Give the current task at most one primary action. Use secondary styling for an alternative in the same task. Use a quiet tertiary control for optional help or details. Keep Back and Cancel easy to find.
 - Keep related buttons in one group. Stack them when labels or touch targets need more room. Align edges, use consistent spacing, and keep the visual order and focus order in sync. Avoid nested stacks, competing filled buttons, and unrelated actions in the same group.
 - Keep button roles, order, and confirm/back bindings stable across equivalent screens. Update the primary action only when the task visibly changes. Update its label and input hint together, and keep status changes from moving the other buttons.
