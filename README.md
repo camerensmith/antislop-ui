@@ -5,7 +5,7 @@
 ## Install
 
 ```sh
-npx skills add camerensmith/antislop-video-game-ui-skill --skill antislop-ui
+npx skills add camerensmith/antislop-ui --skill antislop-ui
 ```
 
 ## Use the skill
