@@ -85,6 +85,7 @@ Main menu
 
 ### Button hierarchy and context switching
 
+- Keep directly comparable choices together when the player can scan their differences. Group or filter large sets and make the way to reveal more visible. Use submenus when they make the decision easier.
 - Center the content of each standard button horizontally and vertically within its visible bounds. Center the label, icon, and input glyph as one group. For a button with only an icon, center the icon itself. Use a consistent intentional alignment for navigation and list rows.
 - Check every button in context across supported sizes, input methods, and states, including focus, press, disabled, and loading where applicable. Check the longest localized label and verify that icons, labels, and hit targets stay aligned as states change.
 - Apply the same centering and review to tabs, chips, pills, badges, and other enclosed UI elements. Center the label and icons as one group within the visible bounds, with balanced padding. Use deliberate alignment for containers with separate fields or controls.
@@ -140,6 +141,8 @@ Fix confusing game design before adding instructions. Teach through play whereve
 
 ## Feedback and notifications
 
+- Keep routine alerts static. For an important state change, use one brief cue and let it settle. Place urgent alerts near the current focus of play, keep them visible long enough to act, and distinguish alert sounds by rhythm or tone as well as volume.
+- After a meaningful action, show the result and what it changes for the next decision. Keep long-term reward totals in their own view when they add nothing to the immediate feedback.
 - On a critical hit, give stronger feedback than on a routine hit. Keep ordinary pickups from stacking effects. Respect separate audio, haptic, and visual settings and keep essential cues recognizable with optional channels off.
 - After a death, show the outcome clearly, identify the damage source when available, and offer a useful retry cue when the cause alone does not guide recovery.
 
@@ -164,6 +167,7 @@ Make the hierarchy readable before adding decoration. Follow the game’s art di
 
 ### Layout
 
+- Treat F and Z scan patterns as observations. Start with the player's task and reading direction. For decision screens, check what they notice first, what they compare, and where they act. Use headings, grouping, and spacing to make that path clear.
 - Use the original web-layout check of a 14-inch laptop and a narrow viewport. Keep the main content above the fold where the flow allows it.
 - Let content determine widths and spacing. Use a shared spacing scale and larger gaps between groups. Avoid forcing every view into the same centered grid or repeating equally prominent card stacks for unrelated tasks.
 
@@ -294,3 +298,5 @@ Walk through the game in motion and check the common failure patterns before del
 Visual and interaction guidance draws on [AntiSlopUI](https://github.com/Vanszs/AntiSlopUI) by Vanszs and [anti-slop](https://github.com/miqdadbadjuber/anti-slop) by Miqdad Badjuber.
 
 Game UI guidance also draws on [Unity](https://unity.com/blog/video-game-ui-ux-basics), [Page Flows](https://pageflows.com/resources/game-ui-design-leveling-up-your-ui/), and [Nicolas Kraj](https://medium.com/@nicolaskraj/designing-efficient-user-interfaces-for-games-be20b516f1c2).
+
+Guidance on attention and comparison draws on [UI Design for Guiding Human Gaze and Behavior](https://note.com/tsuki_nowa/n/n1af647955617?hl=en).
